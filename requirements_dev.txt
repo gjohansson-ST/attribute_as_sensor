@@ -1,4 +1,4 @@
-debugpy==1.8.22
+debugpy==1.8.23
 homeassistant==2026.12.0
 prek==0.6.1
 pytest-homeassistant==2026.12.0
